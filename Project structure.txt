@@ -1,0 +1,7 @@
+task-manager/
+├── app.py              # Точка входа (CLI)
+├── models.py           # Модель Task и работа с БД
+├── services.py         # Бизнес-логика (фильтрация, создание)
+├── requirements.txt    # Зависимости
+└── tests/
+    └── test_services.py
